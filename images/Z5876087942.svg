@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<svg:svg version="1.1" baseProfile="full"
+        xmlns:svg="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+        xml:space="preserve" width="300px" height="300px" >
+<svg:line x1="35.05" y1="134.54" x2="47.16" y2="135.37" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="47.16" y1="135.37" x2="59.27" y2="136.20" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="35.45" y1="128.84" x2="47.56" y2="129.67" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="47.56" y1="129.67" x2="59.67" y2="130.50" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="29.75,136.26 40.75,136.26 40.75,127.12 29.75,127.12 29.75,136.26"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(0,0,255)" x="29.75" y="136.26">HN</svg:text>
+</svg:g><svg:line x1="59.47" y1="133.35" x2="65.92" y2="143.64" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="65.92" y1="143.64" x2="72.36" y2="153.92" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="75.05" y1="114.73" x2="67.26" y2="124.04" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="67.26" y1="124.04" x2="59.47" y2="133.35" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="72.36" y1="153.92" x2="84.14" y2="150.97" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="84.14" y1="150.97" x2="95.91" y2="148.02" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="73.33" y1="147.79" x2="82.75" y2="145.43" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="82.75" y1="145.43" x2="92.17" y2="143.07" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="69.61,158.49 75.11,158.49 75.11,149.35 69.61,149.35 69.61,158.49"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(0,0,255)" x="69.61" y="158.49">N</svg:text>
+</svg:g><svg:line x1="95.91" y1="148.02" x2="114.53" y2="163.60" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="95.91" y1="148.02" x2="96.74" y2="135.91" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="96.74" y1="135.91" x2="97.57" y2="123.80" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="114.53" y1="163.60" x2="125.93" y2="159.43" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="125.93" y1="159.43" x2="137.33" y2="155.27" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="137.33" y1="155.27" x2="146.64" y2="163.06" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="146.64" y1="163.06" x2="155.95" y2="170.85" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="131.83,159.84 142.83,159.84 142.83,150.70 131.83,150.70 131.83,159.84"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(0,0,255)" x="131.83" y="159.84">NH</svg:text>
+</svg:g><svg:line x1="153.14" y1="170.36" x2="151.04" y2="182.31" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="151.04" y1="182.31" x2="148.95" y2="194.27" stroke="rgb(255,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="158.76" y1="171.34" x2="156.67" y2="183.30" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="156.67" y1="183.30" x2="154.58" y2="195.25" stroke="rgb(255,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="155.95" y1="170.85" x2="178.75" y2="162.51" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="148.80,199.33 154.73,199.33 154.73,190.19 148.80,190.19 148.80,199.33"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(255,0,0)" x="148.80" y="199.33">O</svg:text>
+</svg:g><svg:line x1="178.75" y1="162.51" x2="188.82" y2="169.29" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="188.82" y1="169.29" x2="198.90" y2="176.06" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="185.41" y1="139.17" x2="178.75" y2="162.51" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="190.24" y1="143.07" x2="184.91" y2="161.75" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="198.90" y1="176.06" x2="208.45" y2="168.58" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:line x1="208.45" y1="168.58" x2="218.01" y2="161.09" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="193.40,180.63 204.40,180.63 204.40,171.49 193.40,171.49 193.40,180.63"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(0,0,255)" x="193.40" y="180.63">NH</svg:text>
+</svg:g><svg:line x1="218.01" y1="161.09" x2="241.92" y2="165.28" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="221.38" y1="155.88" x2="240.52" y2="159.23" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="209.67" y1="138.29" x2="218.01" y2="161.09" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="241.92" y1="165.28" x2="257.50" y2="146.66" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="257.50" y1="146.66" x2="249.17" y2="123.86" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="251.30" y1="146.34" x2="244.64" y2="128.10" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="249.17" y1="123.86" x2="256.96" y2="114.55" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="256.96" y1="114.55" x2="264.75" y2="105.24" stroke="rgb(127,76,25)" stroke-width="1"></svg:line>
+<svg:line x1="249.17" y1="123.86" x2="225.26" y2="119.67" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="260.94,109.81 268.56,109.81 268.56,100.67 260.94,100.67 260.94,109.81"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(127,76,25)" x="260.94" y="109.81">Br</svg:text>
+</svg:g><svg:line x1="225.26" y1="119.67" x2="209.67" y2="138.29" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="228.08" y1="125.20" x2="215.61" y2="140.09" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="209.67" y1="138.29" x2="185.41" y2="139.17" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="185.41" y1="139.17" x2="177.93" y2="129.61" stroke="rgb(0,0,0)" stroke-width="1"></svg:line>
+<svg:line x1="177.93" y1="129.61" x2="170.44" y2="120.06" stroke="rgb(51,204,204)" stroke-width="1"></svg:line>
+<svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="168.11,124.63 172.77,124.63 172.77,115.49 168.11,115.49 168.11,124.63"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(51,204,204)" x="168.11" y="124.63">F</svg:text>
+</svg:g><svg:line x1="97.57" y1="123.80" x2="75.05" y2="114.73" stroke="rgb(0,0,255)" stroke-width="1"></svg:line>
+<svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="92.07,128.37 103.07,128.37 103.07,119.23 92.07,119.23 92.07,128.37"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(0,0,255)" x="92.07" y="128.37">NH</svg:text>
+</svg:g><svg:polygon fill="rgb(255,255,255)" stroke="none" stroke-width="0" points="69.55,119.30 80.55,119.30 80.55,110.16 69.55,110.16 69.55,119.30"></svg:polygon>
+<svg:g>  <svg:text font-family="helvetica"   font-size="7.62" fill="rgb(0,0,255)" x="69.55" y="119.30">NH</svg:text>
+</svg:g></svg:svg>
